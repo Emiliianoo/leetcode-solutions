@@ -5,16 +5,7 @@
 #         self.next = next
 class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
-        dummy = node = ListNode(0, None)
-
-        if list1 and list2:
-            if list1.val < list2.val:
-                node = list1
-                list1 = list1.next
-            else:
-                node = list2
-                list2 = list2.next
-            dummy.next = node
+        dummy = node = ListNode()
 
         while list1 and list2:
             if list1.val < list2.val:
